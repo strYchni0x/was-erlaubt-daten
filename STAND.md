@@ -1,6 +1,6 @@
 # Aktueller Stand
 
-Datenstand: 2026-11-22
+Datenstand: 2026-12-06
 
 | Bundesland | Größe |
 |---|---:|
@@ -17,7 +17,7 @@ Datenstand: 2026-11-22
 | rheinland-pfalz | 12.3 MB |
 | saarland | 2.3 MB |
 | sachsen | 10.6 MB |
-| sachsen-anhalt | 8.0 MB |
+| sachsen-anhalt | 8.1 MB |
 | schleswig-holstein | 7.0 MB |
 | thueringen | 6.7 MB |
-| **gesamt** | **205.1 MB** |
+| **gesamt** | **205.3 MB** |
