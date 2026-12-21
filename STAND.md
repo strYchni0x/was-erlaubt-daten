@@ -1,18 +1,18 @@
 # Aktueller Stand
 
-Datenstand: 2026-12-06
+Datenstand: 2026-12-20
 
 | Bundesland | Größe |
 |---|---:|
-| baden-wuerttemberg | 27.9 MB |
-| bayern | 38.2 MB |
+| baden-wuerttemberg | 28.0 MB |
+| bayern | 38.3 MB |
 | berlin | 3.6 MB |
 | brandenburg | 10.4 MB |
 | bremen | 0.8 MB |
 | hamburg | 1.8 MB |
 | hessen | 14.8 MB |
 | mecklenburg-vorpommern | 4.8 MB |
-| niedersachsen | 21.9 MB |
+| niedersachsen | 22.0 MB |
 | nordrhein-westfalen | 34.1 MB |
 | rheinland-pfalz | 12.3 MB |
 | saarland | 2.3 MB |
@@ -20,4 +20,4 @@ Datenstand: 2026-12-06
 | sachsen-anhalt | 8.1 MB |
 | schleswig-holstein | 7.0 MB |
 | thueringen | 6.7 MB |
-| **gesamt** | **205.3 MB** |
+| **gesamt** | **205.5 MB** |
